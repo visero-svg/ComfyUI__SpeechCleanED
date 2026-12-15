@@ -1,0 +1,873 @@
+{
+    "version":  0.4,
+    "links":  [
+                  [
+                      1,
+                      1,
+                      0,
+                      2,
+                      0,
+                      "STRING"
+                  ],
+                  [
+                      2,
+                      2,
+                      0,
+                      3,
+                      0,
+                      "STRING"
+                  ],
+                  [
+                      3,
+                      1,
+                      1,
+                      4,
+                      0,
+                      "STRING"
+                  ],
+                  [
+                      4,
+                      1,
+                      2,
+                      3,
+                      1,
+                      "FLOAT"
+                  ],
+                  [
+                      5,
+                      1,
+                      2,
+                      4,
+                      1,
+                      "FLOAT"
+                  ],
+                  [
+                      6,
+                      3,
+                      0,
+                      5,
+                      0,
+                      "STRING"
+                  ],
+                  [
+                      7,
+                      2,
+                      0,
+                      5,
+                      1,
+                      "STRING"
+                  ],
+                  [
+                      8,
+                      4,
+                      0,
+                      6,
+                      4,
+                      "STRING"
+                  ],
+                  [
+                      9,
+                      1,
+                      2,
+                      5,
+                      2,
+                      "FLOAT"
+                  ],
+                  [
+                      10,
+                      2,
+                      0,
+                      6,
+                      0,
+                      "STRING"
+                  ],
+                  [
+                      11,
+                      1,
+                      0,
+                      6,
+                      1,
+                      "STRING"
+                  ],
+                  [
+                      12,
+                      1,
+                      1,
+                      6,
+                      2,
+                      "STRING"
+                  ],
+                  [
+                      13,
+                      5,
+                      0,
+                      6,
+                      3,
+                      "STRING"
+                  ],
+                  [
+                      14,
+                      1,
+                      3,
+                      7,
+                      0,
+                      "STRING"
+                  ],
+                  [
+                      15,
+                      3,
+                      1,
+                      7,
+                      1,
+                      "STRING"
+                  ],
+                  [
+                      16,
+                      5,
+                      1,
+                      7,
+                      2,
+                      "STRING"
+                  ],
+                  [
+                      18,
+                      6,
+                      0,
+                      7,
+                      4,
+                      "STRING"
+                  ],
+                  [
+                      19,
+                      5,
+                      0,
+                      8,
+                      0,
+                      "STRING"
+                  ],
+                  [
+                      20,
+                      4,
+                      0,
+                      8,
+                      1,
+                      "STRING"
+                  ],
+                  [
+                      22,
+                      10,
+                      0,
+                      9,
+                      0,
+                      "STRING"
+                  ],
+                  [
+                      23,
+                      10,
+                      1,
+                      9,
+                      2,
+                      "STRING"
+                  ],
+                  [
+                      24,
+                      1,
+                      2,
+                      9,
+                      1,
+                      "FLOAT"
+                  ],
+                  [
+                      25,
+                      9,
+                      1,
+                      7,
+                      3,
+                      "STRING"
+                  ],
+                  [
+                      26,
+                      8,
+                      0,
+                      10,
+                      0,
+                      "STRING"
+                  ],
+                  [
+                      27,
+                      8,
+                      1,
+                      10,
+                      1,
+                      "STRING"
+                  ],
+                  [
+                      28,
+                      9,
+                      0,
+                      6,
+                      5,
+                      "STRING"
+                  ]
+              ],
+    "nodes":  [
+                  {
+                      "mode":  0,
+                      "id":  1,
+                      "type":  "RawFootageSorter",
+                      "size":  [
+                                   390,
+                                   250
+                               ],
+                      "pos":  [
+                                  40,
+                                  220
+                              ],
+                      "order":  0,
+                      "flags":  {
+
+                                },
+                      "widgets_values":  [
+                                             "N:/Video AI/raw_cards",
+                                             "N:/Video AI/interviews",
+                                             "N:/Video AI/broll",
+                                             -45,
+                                             "copy",
+                                             false
+                                         ],
+                      "outputs":  [
+                                      {
+                                          "links":  [
+                                                        1,
+                                                        11
+                                                    ],
+                                          "slot_index":  0,
+                                          "name":  "interviews_folder",
+                                          "type":  "STRING"
+                                      },
+                                      {
+                                          "links":  [
+                                                        3,
+                                                        12
+                                                    ],
+                                          "slot_index":  1,
+                                          "name":  "broll_folder",
+                                          "type":  "STRING"
+                                      },
+                                      {
+                                          "links":  [
+                                                        4,
+                                                        5,
+                                                        9,
+                                                        24
+                                                    ],
+                                          "slot_index":  2,
+                                          "name":  "detected_fps",
+                                          "type":  "FLOAT"
+                                      },
+                                      {
+                                          "links":  [
+                                                        14
+                                                    ],
+                                          "slot_index":  3,
+                                          "name":  "sort_summary",
+                                          "type":  "STRING"
+                                      }
+                                  ],
+                      "properties":  {
+                                         "Node name for S\u0026R":  "RawFootageSorter"
+                                     }
+                  },
+                  {
+                      "mode":  0,
+                      "id":  2,
+                      "type":  "VideoChunkSplitter",
+                      "size":  [
+                                   370,
+                                   190
+                               ],
+                      "pos":  [
+                                  490,
+                                  60
+                              ],
+                      "order":  1,
+                      "flags":  {
+
+                                },
+                      "widgets_values":  [
+                                             "N:/Video AI/interviews",
+                                             "N:/Video AI/chunks",
+                                             25,
+                                             true
+                                         ],
+                      "outputs":  [
+                                      {
+                                          "links":  [
+                                                        2,
+                                                        7,
+                                                        10
+                                                    ],
+                                          "slot_index":  0,
+                                          "name":  "chunks_folder",
+                                          "type":  "STRING"
+                                      },
+                                      {
+                                          "links":  [
+
+                                                    ],
+                                          "slot_index":  1,
+                                          "name":  "split_summary",
+                                          "type":  "STRING"
+                                      }
+                                  ],
+                      "properties":  {
+                                         "Node name for S\u0026R":  "VideoChunkSplitter"
+                                     },
+                      "inputs":  [
+                                     {
+                                         "widget":  {
+                                                        "name":  "source_folder"
+                                                    },
+                                         "link":  1,
+                                         "name":  "source_folder",
+                                         "type":  "STRING"
+                                     }
+                                 ]
+                  },
+                  {
+                      "mode":  0,
+                      "id":  3,
+                      "type":  "BatchSpeechCleanEDL",
+                      "size":  [
+                                   450,
+                                   400
+                               ],
+                      "pos":  [
+                                  920,
+                                  60
+                              ],
+                      "order":  2,
+                      "flags":  {
+
+                                },
+                      "widgets_values":  [
+                                             "N:/Video AI/chunks",
+                                             "N:/Video AI/output",
+                                             25,
+                                             "http://127.0.0.1:11434",
+                                             "qwen2.5vl:3b",
+                                             0,
+                                             0.22,
+                                             0.32,
+                                             "Ты ассистент режиссера монтажа. Перед тобой расшифровка МОНОЛОГА одного спикера, разбитая на реплики с ID и текстом. В монологе спикер последовательно раскрывает мысль, поэтому сохраняй ВСЕ смысловые фразы, рассуждения и пояснения. Отметь на удаление ТОЛЬКО явные технические браки речи: 1) оборванные на полуслове фальстарты, которые спикер тут же переговорил заново; 2) одиночные слова-паразиты и междометия (\u0027эээ\u0027, \u0027ну вот\u0027, \u0027как бы\u0027, \u0027типа\u0027) без смысловой нагрузки. Если сомневаешься — ОСТАВЛЯЙ реплику. Верни ТОЛЬКО JSON-список чисел (ID на удаление), например:. Если удалять нечего, верни []."
+                                         ],
+                      "outputs":  [
+                                      {
+                                          "links":  [
+                                                        6
+                                                    ],
+                                          "slot_index":  0,
+                                          "name":  "output_dir",
+                                          "type":  "STRING"
+                                      },
+                                      {
+                                          "links":  [
+                                                        15
+                                                    ],
+                                          "slot_index":  1,
+                                          "name":  "speech_summary",
+                                          "type":  "STRING"
+                                      }
+                                  ],
+                      "properties":  {
+                                         "Node name for S\u0026R":  "BatchSpeechCleanEDL"
+                                     },
+                      "inputs":  [
+                                     {
+                                         "widget":  {
+                                                        "name":  "input_folder"
+                                                    },
+                                         "link":  2,
+                                         "name":  "input_folder",
+                                         "type":  "STRING"
+                                     },
+                                     {
+                                         "widget":  {
+                                                        "name":  "fps"
+                                                    },
+                                         "link":  4,
+                                         "name":  "fps",
+                                         "type":  "FLOAT"
+                                     }
+                                 ]
+                  },
+                  {
+                      "mode":  0,
+                      "id":  5,
+                      "type":  "EDLChunkMerger",
+                      "size":  [
+                                   400,
+                                   240
+                               ],
+                      "pos":  [
+                                  1430,
+                                  60
+                              ],
+                      "order":  3,
+                      "flags":  {
+
+                                },
+                      "widgets_values":  [
+                                             "N:/Video AI/output",
+                                             "N:/Video AI/chunks",
+                                             "N:/Video AI/raw_cards",
+                                             25,
+                                             "AUTO",
+                                             true
+                                         ],
+                      "outputs":  [
+                                      {
+                                          "links":  [
+                                                        13,
+                                                        19
+                                                    ],
+                                          "slot_index":  0,
+                                          "name":  "output_dir",
+                                          "type":  "STRING"
+                                      },
+                                      {
+                                          "links":  [
+                                                        16
+                                                    ],
+                                          "slot_index":  1,
+                                          "name":  "merge_summary",
+                                          "type":  "STRING"
+                                      }
+                                  ],
+                      "properties":  {
+                                         "Node name for S\u0026R":  "EDLChunkMerger"
+                                     },
+                      "inputs":  [
+                                     {
+                                         "widget":  {
+                                                        "name":  "edl_folder"
+                                                    },
+                                         "link":  6,
+                                         "name":  "edl_folder",
+                                         "type":  "STRING"
+                                     },
+                                     {
+                                         "widget":  {
+                                                        "name":  "chunks_folder"
+                                                    },
+                                         "link":  7,
+                                         "name":  "chunks_folder",
+                                         "type":  "STRING"
+                                     },
+                                     {
+                                         "widget":  {
+                                                        "name":  "fps"
+                                                    },
+                                         "link":  9,
+                                         "name":  "fps",
+                                         "type":  "FLOAT"
+                                     }
+                                 ]
+                  },
+                  {
+                      "mode":  0,
+                      "id":  4,
+                      "type":  "BatchBrollMarkersCSV",
+                      "size":  [
+                                   450,
+                                   380
+                               ],
+                      "pos":  [
+                                  490,
+                                  340
+                              ],
+                      "order":  4,
+                      "flags":  {
+
+                                },
+                      "widgets_values":  [
+                                             "N:/Video AI/broll",
+                                             "N:/Video AI/output",
+                                             25,
+                                             "http://127.0.0.1:11434",
+                                             "qwen2.5vl:3b",
+                                             0.35,
+                                             5,
+                                             "Опиши кадр (B-roll) для монтажера одним коротким тегом на русском языке в формате: Крупность (Крупный/Средний/Общий/Деталь) | Объект и движение в кадре | Свет и атмосфера. Без лишних слов, только эта строка."
+                                         ],
+                      "outputs":  [
+                                      {
+                                          "links":  [
+                                                        8,
+                                                        20
+                                                    ],
+                                          "slot_index":  0,
+                                          "name":  "output_dir",
+                                          "type":  "STRING"
+                                      },
+                                      {
+                                          "links":  [
+
+                                                    ],
+                                          "slot_index":  1,
+                                          "name":  "broll_summary",
+                                          "type":  "STRING"
+                                      }
+                                  ],
+                      "properties":  {
+                                         "Node name for S\u0026R":  "BatchBrollMarkersCSV"
+                                     },
+                      "inputs":  [
+                                     {
+                                         "widget":  {
+                                                        "name":  "input_folder"
+                                                    },
+                                         "link":  3,
+                                         "name":  "input_folder",
+                                         "type":  "STRING"
+                                     },
+                                     {
+                                         "widget":  {
+                                                        "name":  "fps"
+                                                    },
+                                         "link":  5,
+                                         "name":  "fps",
+                                         "type":  "FLOAT"
+                                     }
+                                 ]
+                  },
+                  {
+                      "mode":  0,
+                      "id":  8,
+                      "type":  "EditPackagerNode",
+                      "size":  [
+                                   400,
+                                   190
+                               ],
+                      "pos":  [
+                                  1430,
+                                  360
+                              ],
+                      "order":  5,
+                      "flags":  {
+
+                                },
+                      "widgets_values":  [
+                                             "N:/Video AI/raw_cards",
+                                             "N:/Video AI/output",
+                                             "N:/Video AI/READY_FOR_EDIT"
+                                         ],
+                      "outputs":  [
+                                      {
+                                          "links":  [
+                                                        26
+                                                    ],
+                                          "slot_index":  0,
+                                          "name":  "final_edit_folder",
+                                          "type":  "STRING"
+                                      },
+                                      {
+                                          "links":  [
+                                                        27
+                                                    ],
+                                          "slot_index":  1,
+                                          "name":  "package_summary",
+                                          "type":  "STRING"
+                                      }
+                                  ],
+                      "properties":  {
+                                         "Node name for S\u0026R":  "EditPackagerNode"
+                                     },
+                      "inputs":  [
+                                     {
+                                         "link":  19,
+                                         "name":  "speech_done_signal",
+                                         "type":  "STRING"
+                                     },
+                                     {
+                                         "link":  20,
+                                         "name":  "broll_done_signal",
+                                         "type":  "STRING"
+                                     }
+                                 ]
+                  },
+                  {
+                      "mode":  0,
+                      "id":  10,
+                      "type":  "MarkerPauseOptimizer",
+                      "size":  [
+                                   390,
+                                   160
+                               ],
+                      "pos":  [
+                                  1890,
+                                  360
+                              ],
+                      "order":  6,
+                      "flags":  {
+
+                                },
+                      "widgets_values":  [
+                                             "N:/Video AI/READY_FOR_EDIT",
+                                             "YouTube_Standard (0.55s)",
+                                             0.55
+                                         ],
+                      "outputs":  [
+                                      {
+                                          "links":  [
+                                                        22
+                                                    ],
+                                          "slot_index":  0,
+                                          "name":  "final_edit_folder",
+                                          "type":  "STRING"
+                                      },
+                                      {
+                                          "links":  [
+                                                        23
+                                                    ],
+                                          "slot_index":  1,
+                                          "name":  "optimize_summary",
+                                          "type":  "STRING"
+                                      }
+                                  ],
+                      "properties":  {
+                                         "Node name for S\u0026R":  "MarkerPauseOptimizer"
+                                     },
+                      "inputs":  [
+                                     {
+                                         "widget":  {
+                                                        "name":  "final_edit_folder"
+                                                    },
+                                         "link":  26,
+                                         "name":  "final_edit_folder",
+                                         "type":  "STRING"
+                                     },
+                                     {
+                                         "link":  27,
+                                         "name":  "package_done_signal",
+                                         "type":  "STRING"
+                                     }
+                                 ]
+                  },
+                  {
+                      "mode":  0,
+                      "id":  9,
+                      "type":  "MasterTimelineBuilder",
+                      "size":  [
+                                   420,
+                                   190
+                               ],
+                      "pos":  [
+                                  2340,
+                                  360
+                              ],
+                      "order":  7,
+                      "flags":  {
+
+                                },
+                      "widgets_values":  [
+                                             "N:/Video AI/READY_FOR_EDIT",
+                                             25,
+                                             1
+                                         ],
+                      "outputs":  [
+                                      {
+                                          "links":  [
+                                                        28
+                                                    ],
+                                          "slot_index":  0,
+                                          "name":  "master_xml_path",
+                                          "type":  "STRING"
+                                      },
+                                      {
+                                          "links":  [
+                                                        25
+                                                    ],
+                                          "slot_index":  1,
+                                          "name":  "master_summary",
+                                          "type":  "STRING"
+                                      }
+                                  ],
+                      "properties":  {
+                                         "Node name for S\u0026R":  "MasterTimelineBuilder"
+                                     },
+                      "inputs":  [
+                                     {
+                                         "widget":  {
+                                                        "name":  "final_edit_folder"
+                                                    },
+                                         "link":  22,
+                                         "name":  "final_edit_folder",
+                                         "type":  "STRING"
+                                     },
+                                     {
+                                         "widget":  {
+                                                        "name":  "master_fps"
+                                                    },
+                                         "link":  24,
+                                         "name":  "master_fps",
+                                         "type":  "FLOAT"
+                                     },
+                                     {
+                                         "link":  23,
+                                         "name":  "package_done_signal",
+                                         "type":  "STRING"
+                                     }
+                                 ]
+                  },
+                  {
+                      "mode":  0,
+                      "id":  6,
+                      "type":  "FolderCleaner",
+                      "size":  [
+                                   420,
+                                   230
+                               ],
+                      "pos":  [
+                                  2340,
+                                  60
+                              ],
+                      "order":  8,
+                      "flags":  {
+
+                                },
+                      "widgets_values":  [
+                                             "N:/Video AI/chunks",
+                                             "N:/Video AI/interviews",
+                                             "N:/Video AI/broll",
+                                             "N:/Video AI/output",
+                                             true
+                                         ],
+                      "outputs":  [
+                                      {
+                                          "links":  [
+                                                        18
+                                                    ],
+                                          "slot_index":  0,
+                                          "name":  "clean_summary",
+                                          "type":  "STRING"
+                                      }
+                                  ],
+                      "properties":  {
+                                         "Node name for S\u0026R":  "FolderCleaner"
+                                     },
+                      "inputs":  [
+                                     {
+                                         "widget":  {
+                                                        "name":  "chunks_folder"
+                                                    },
+                                         "link":  10,
+                                         "name":  "chunks_folder",
+                                         "type":  "STRING"
+                                     },
+                                     {
+                                         "widget":  {
+                                                        "name":  "interviews_folder"
+                                                    },
+                                         "link":  11,
+                                         "name":  "interviews_folder",
+                                         "type":  "STRING"
+                                     },
+                                     {
+                                         "widget":  {
+                                                        "name":  "broll_folder"
+                                                    },
+                                         "link":  12,
+                                         "name":  "broll_folder",
+                                         "type":  "STRING"
+                                     },
+                                     {
+                                         "link":  13,
+                                         "name":  "speech_done_signal",
+                                         "type":  "STRING"
+                                     },
+                                     {
+                                         "link":  8,
+                                         "name":  "broll_done_signal",
+                                         "type":  "STRING"
+                                     },
+                                     {
+                                         "link":  28,
+                                         "name":  "master_done_signal",
+                                         "type":  "STRING"
+                                     }
+                                 ]
+                  },
+                  {
+                      "mode":  0,
+                      "id":  7,
+                      "type":  "PipelineStatusMonitor",
+                      "size":  [
+                                   460,
+                                   420
+                               ],
+                      "pos":  [
+                                  2820,
+                                  180
+                              ],
+                      "order":  9,
+                      "flags":  {
+
+                                },
+                      "widgets_values":  [
+                                             "N:/Video AI/history"
+                                         ],
+                      "outputs":  [
+                                      {
+                                          "links":  [
+
+                                                    ],
+                                          "slot_index":  0,
+                                          "name":  "full_report",
+                                          "type":  "STRING"
+                                      }
+                                  ],
+                      "properties":  {
+                                         "Node name for S\u0026R":  "PipelineStatusMonitor"
+                                     },
+                      "inputs":  [
+                                     {
+                                         "link":  14,
+                                         "name":  "sort_info",
+                                         "type":  "STRING"
+                                     },
+                                     {
+                                         "link":  15,
+                                         "name":  "speech_info",
+                                         "type":  "STRING"
+                                     },
+                                     {
+                                         "link":  16,
+                                         "name":  "merge_info",
+                                         "type":  "STRING"
+                                     },
+                                     {
+                                         "link":  25,
+                                         "name":  "broll_info",
+                                         "type":  "STRING"
+                                     },
+                                     {
+                                         "link":  18,
+                                         "name":  "clean_info",
+                                         "type":  "STRING"
+                                     }
+                                 ]
+                  }
+              ],
+    "config":  {
+
+               },
+    "extra":  {
+
+              },
+    "last_node_id":  10,
+    "groups":  [
+
+               ],
+    "last_link_id":  28
+}
